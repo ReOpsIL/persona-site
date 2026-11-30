@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy – Persona</title>
+<meta name="description" content="How Persona handles Google account data.">
+<style>
+  :root { color-scheme: light dark; --text: #1c1d1f; --muted: #5a5e66; --bg: #ffffff; --accent: #0b6e5e; --line: #e2e4e8; }
+  @media (prefers-color-scheme: dark) { :root { --text: #eceef1; --muted: #a9aeb7; --bg: #17181a; --accent: #5ccdb8; --line: #33363b; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 56px 20px 72px; }
+  h1 { font-size: 34px; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy policy</h1>
+  <p class="lead">Persona. Last updated 30 November 2026.</p>
+
+  <p>Persona is a private, non-commercial personal assistant. It runs on its owner's own Mac and is used only with the owner's own Google account. There are no other users.</p>
+
+  <h2>What Persona can access</h2>
+  <p>With the owner's permission, Persona can:</p>
+  <ul>
+    <li>read Gmail messages and threads;</li>
+    <li>create Gmail drafts and send them;</li>
+    <li>read and create Google Calendar events.</li>
+  </ul>
+  <p>It cannot delete mail.</p>
+
+  <h2>How the data is used</h2>
+  <p>Persona uses this access only to carry out what the owner asks: answering questions about their mail and calendar, preparing briefs and reminders, and drafting replies and events. An email is sent, or an event created, only after the owner approves that specific action.</p>
+  <p>The data is not sold, not used for advertising, and not shared with anyone for their own purposes.</p>
+
+  <h2>Where the data goes</h2>
+  <ul>
+    <li><strong>The owner's Mac.</strong> Persona runs there. It keeps a local database with its activity log, pending requests, and notes the owner asked it to remember. The Google sign-in is stored there too, readable only by the owner.</li>
+    <li><strong>Anthropic.</strong> To understand a request and write a reply, the relevant mail or calendar text is sent to Anthropic's Claude API, which processes it and returns the answer.</li>
+    <li><strong>Telegram.</strong> Persona talks to its owner through a private Telegram bot, so its replies, which can include summaries of mail and calendar entries, pass through Telegram to reach the owner.</li>
+  </ul>
+  <p>No other party receives Google account data.</p>
+
+  <h2>Keeping and removing data</h2>
+  <p>Data stays in the local database on the owner's Mac until the owner deletes it. The owner can remove Persona's access to their Google account at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be raised as an issue on the <a href="https://github.com/ReOpsIL/persona-site/issues">project's GitHub page</a>.</p>
+
+  <footer>
+    <a href="./">Persona</a>
+  </footer>
+</main>
+</body>
+</html>
